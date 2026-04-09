@@ -1,0 +1,113 @@
+/* ============================================
+   assets/css/style.css
+   Sistem Penyetoran & Penjualan Hasil Tani
+   ============================================ */
+
+/* ---------- Umum ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f7f0;            /* hijau sangat muda */
+    min-height: 100vh;
+}
+
+/* ---------- Kartu / Panel ---------- */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+.card-header {
+    background: linear-gradient(135deg, #2e7d32, #43a047);
+    color: #fff;
+    border-radius: 12px 12px 0 0;
+    font-weight: 600;
+}
+
+/* ---------- Tabel ---------- */
+table.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+table.table thead {
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-weight: 600;
+    font-size: .88rem;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+table.table tbody tr:hover {
+    background-color: #f1f8e9;
+}
+
+/* ---------- Badge Status ---------- */
+.badge-menunggu  { background-color: #ffc107; color: #333; }
+.badge-diterima  { background-color: #28a745; color: #fff; }
+.badge-ditolak   { background-color: #dc3545; color: #fff; }
+
+/* ---------- Tombol ---------- */
+.btn-terima {
+    background-color: #28a745;
+    border-color:     #28a745;
+    color:            #fff;
+    font-size:        .82rem;
+}
+.btn-terima:hover { background-color: #218838; }
+
+.btn-tolak {
+    background-color: #dc3545;
+    border-color:     #dc3545;
+    color:            #fff;
+    font-size:        .82rem;
+}
+.btn-tolak:hover { background-color: #c82333; }
+
+/* ---------- Login Page ---------- */
+.login-wrapper {
+    min-height: 100vh;
+    display:    flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+}
+.login-card {
+    width:         100%;
+    max-width:     420px;
+    border-radius: 16px;
+    box-shadow:    0 8px 30px rgba(0,0,0,.12);
+}
+.login-card .card-header {
+    border-radius: 16px 16px 0 0;
+    text-align:    center;
+    padding:       1.4rem 1rem;
+}
+.login-card .card-header i {
+    font-size: 2.4rem;
+    display:   block;
+    margin-bottom: .2rem;
+}
+
+/* ---------- Stat Card (dashboard) ---------- */
+.stat-card {
+    border-radius: 12px;
+    padding:       1.4rem 1rem;
+    text-align:    center;
+    color:         #fff;
+}
+.stat-card .stat-number {
+    font-size:   2rem;
+    font-weight: 700;
+}
+.stat-card .stat-label {
+    font-size:   .82rem;
+    opacity:     .88;
+}
+.stat-green   { background: linear-gradient(135deg, #2e7d32, #66bb6a); }
+.stat-orange  { background: linear-gradient(135deg, #e65100, #fb8c00); }
+.stat-blue    { background: linear-gradient(135deg, #1565c0, #42a5f5); }
+.stat-red     { background: linear-gradient(135deg, #c62828, #ef5350); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+    .stat-card { margin-bottom: 12px; }
+}
